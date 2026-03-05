@@ -12,7 +12,9 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.berkayaslan.my-app",
+      "appleTeamId": "HBXB78DL97"
     },
     "android": {
       "adaptiveIcon": {
@@ -21,10 +23,25 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.berkayaslan.myapp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "rn-mrz-scanner",
+        {
+          "cameraPermissionText": "We need camera access to scan your document's MRZ."
+        }
+      ],
+      [
+        "rn-passport-reader",
+        {
+          "masterListPem": "./assets/bundle.pem"
+        }
+      ]
+    ]
   }
 }

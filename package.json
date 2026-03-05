@@ -1,18 +1,20 @@
 {
-  "name": "my-app",
+  "name": "react-native-id-verification",
   "version": "1.0.0",
   "main": "index.ts",
   "scripts": {
     "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
     "web": "expo start --web"
   },
   "dependencies": {
     "expo": "~55.0.5",
     "expo-status-bar": "~55.0.4",
     "react": "19.2.0",
-    "react-native": "0.83.2"
+    "react-native": "0.83.2",
+    "rn-mrz-scanner": "^2.0.3",
+    "rn-passport-reader": "^1.0.7"
   },
   "devDependencies": {
     "@types/react": "~19.2.2",
